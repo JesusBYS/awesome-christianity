@@ -29,6 +29,7 @@ If you find this resource helpful, please consider giving it a ⭐ to help other
 
 ## Theology & Doctrine
 * [Christian Classics Ethereal Library (CCEL)](https://www.ccel.org) - A massive digital library of public domain Christian texts.
+* [Internet Jesus Christian e-Library](https://www.daunlee.com/jesus/search/?lang=en&from=awesome-christianity) - Free full-text search of 306 historic Christian works, from the church fathers to the first Korean Christians, showing each original passage with its source.
 * [Monergism](https://www.monergism.com) - A large directory of Reformed theology resources and articles.
 
 ## News & Contemporary Thought
